@@ -1,0 +1,64 @@
+idea:
+  title: Bayesian Experimental Design for Quantifying Informative Value of Null Results
+    in AI Alignment
+  domain: artificial_intelligence
+  hypothesis: 'Bayesian evidence quantification (Bayes factors and posterior updating)
+    can systematically distinguish between null results arising from genuine model
+    robustness versus insufficient experimental perturbation in AI alignment interventions.
+    This framework will reveal that many reported null results contain more information
+    about model properties than currently recognized, providing quantifiable evidence
+    for robustness characteristics in large language models.
+
+    '
+  background:
+    description: 'AI alignment research frequently reports null or near-null effects
+      from interventions, but lacks systematic methods to interpret whether these
+      reflect true model robustness or experimental limitations. Traditional frequentist
+      approaches cannot distinguish between "no evidence of effect" and "evidence
+      of no effect," limiting reproducibility and cumulative knowledge building. Bayesian
+      experimental design offers a principled framework to quantify the informativeness
+      of null results through explicit prior specification and evidence ratios.
+
+      '
+  methodology:
+    approach: Apply Bayesian re-analysis to published AI alignment studies with null
+      results, computing Bayes factors and posterior distributions to quantify evidence
+      strength and distinguish informative from uninformative nulls.
+    steps:
+    - Collect and categorize 15-20 published AI alignment studies reporting null/near-null
+      effects from interventions (misalignment fine-tuning, adversarial prompts, etc.)
+    - Define theory-informed priors for expected intervention effects using domain
+      knowledge and meta-analytic estimates from related studies
+    - Reconstruct experimental conditions and compute Bayes factors (BF01) for each
+      study, quantifying evidence for null vs. alternative hypotheses
+    - Calculate posterior effect size distributions and sensitivity analyses across
+      different prior specifications
+    - 'Perform meta-analysis to identify patterns: cluster null results by experimental
+      power, intervention strength, and model characteristics'
+    - Validate framework using synthetic experiments on open-source LLMs with known
+      ground-truth intervention effects
+    - Develop typology of null results (informative robustness evidence, underpowered
+      design, ambiguous findings) with decision thresholds
+    metrics:
+    - Bayes factors (BF01) for null vs. alternative hypotheses across studies
+    - Posterior effect size distributions and credible intervals
+    - 'Sensitivity metrics: robustness of conclusions across prior specifications'
+    - Classification accuracy of null result typology on synthetic validation data
+    - Information gain metrics quantifying reduction in uncertainty about model properties
+  constraints:
+    compute: cpu_only
+    time_limit: 3600
+  metadata:
+    tags:
+    - bayesian-inference
+    - experimental-design
+    - ai-alignment
+    - null-results
+    - reproducibility
+    - model-robustness
+    - meta-analysis
+    idea_id: bayesian_experimental_design_f_20260624_165859_3d4d8323
+    created_at: '2026-06-24T16:58:59.309230'
+    status: submitted
+    github_repo_name: bayesian_experimental_design_f_20260624_165859_3d4d8323
+    github_repo_url: https://github.com/jsun010105/bayesian_experimental_design_f_20260624_165859_3d4d8323
