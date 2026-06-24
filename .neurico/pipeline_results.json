@@ -1,0 +1,14 @@
+{
+  "success": false,
+  "stages": {
+    "resource_finder": {
+      "success": false,
+      "completion_marker": null,
+      "outputs": {},
+      "log_file": "/workspaces/bayesian_experimental_design_f_20260624_165859_3d4d8323/logs/resource_finder_claude.log",
+      "transcript_file": "/workspaces/bayesian_experimental_design_f_20260624_165859_3d4d8323/logs/resource_finder_claude_transcript.jsonl",
+      "elapsed_time": 3.9792513847351074
+    }
+  },
+  "work_dir": "/workspaces/bayesian_experimental_design_f_20260624_165859_3d4d8323"
+}
